@@ -1,8 +1,7 @@
-lish-Lite (main)
-$
+
 $ # ⚡ FlipSnap English
 
-**FlipSnap English** é um aplicativo web e Android (APK) gamificado para aprendizado de inglês, projetado com estética _dark-mode neon_. O projeto transforma a memorização tradicional por repetição espaçada (baseada em decks do Anki) em uma experiência interativa, visual e auditiva de alta retenção.
+**FlipSnap English** é um aplicativo web e Android (APK) gamificado para aprendizado de inglês, projetado com estética _dark-mode neon_. O projeto transforma a memorização tradicional por repetição espaçada em uma experiência interativa, visual e auditiva de alta retenção.
 
 ---
 
@@ -20,7 +19,7 @@ $ # ⚡ FlipSnap English
 ## 🛠️ Tecnologias Utilizadas
 
 - **Frontend:** HTML5, CSS3 (Neon UI / Animações), JavaScript (Vanilla ES6+)
-- **Áudio & Conteúdo:** Python (scripts de automação para tradução e geração de áudio Neural TTS em lote a partir de decks Anki)
+- **Áudio & Conteúdo:** Python (scripts de automação para tradução e geração de áudio Neural TTS em lote )
 - **Empacotamento Mobile:** Web-to-APK (Android)
 
 ---
@@ -39,7 +38,7 @@ $ # ⚡ FlipSnap English
 
 ## ✨ Funcionalidades Principais
 
-- **Repetição Espaçada Inteligente (SRS):** Algoritmo inspirado no Anki para revisão otimizada de vocabulário, expressões idiomáticas e frases do dia a dia.
+- **Repetição Espaçada Inteligente (SRS):** para revisão otimizada de vocabulário, expressões idiomáticas e frases do dia a dia.
 - **Exercícios de Escrita Ativa:** Prática de _active recall_ exigindo a digitação correta das frases e termos para consolidar a ortografia e a estrutura gramatical.
 - **Áudio Neural em Lote (Neural TTS):** Pronúncia natural e clara gerada via síntese de voz neural para aprimorar a compreensão auditiva (_listening_).
 - **Reações Dinâmicas de Personagem:** Feedback visual imediato com expressões e animações de personagem que reagem aos acertos, sequências (_streaks_) e erros do usuário.
@@ -51,7 +50,7 @@ $ # ⚡ FlipSnap English
 ## 🛠️ Tecnologias Utilizadas
 
 - **Frontend:** HTML5, CSS3 (Neon UI / Animações), JavaScript (Vanilla ES6+)
-- **Áudio & Conteúdo:** Python (scripts de automação para tradução e geração de áudio Neural TTS em lote a partir de decks Anki)
+- **Áudio & Conteúdo:** Python (scripts de automação para tradução e geração de áudio Neural TTS em lote)
 - **Empacotamento Mobile:** Web-to-APK (Android)
 
 ---
